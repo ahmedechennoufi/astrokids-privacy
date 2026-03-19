@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy – AstroKids: Paint & Learn</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #07071f;
+    color: #e0e8ff;
+    min-height: 100vh;
+    line-height: 1.7;
+  }
+
+  /* Stars */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 10% 15%, white, transparent),
+      radial-gradient(1px 1px at 25% 40%, white, transparent),
+      radial-gradient(1.5px 1.5px at 40% 10%, white, transparent),
+      radial-gradient(1px 1px at 55% 60%, white, transparent),
+      radial-gradient(1px 1px at 70% 25%, white, transparent),
+      radial-gradient(1.5px 1.5px at 80% 70%, white, transparent),
+      radial-gradient(1px 1px at 90% 45%, white, transparent),
+      radial-gradient(1px 1px at 15% 80%, white, transparent),
+      radial-gradient(1px 1px at 60% 85%, white, transparent),
+      radial-gradient(1.5px 1.5px at 35% 55%, white, transparent);
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+  .app-icon {
+    font-size: 72px;
+    display: block;
+    margin-bottom: 16px;
+    animation: float 3s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%,100%{ transform: translateY(0) rotate(-4deg); }
+    50%    { transform: translateY(-10px) rotate(4deg); }
+  }
+  .app-name {
+    font-size: 28px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #FFD93D, #FF6B35, #FF6B9D);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 6px;
+  }
+  .tagline {
+    font-size: 14px;
+    color: #778;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .divider {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #FFD93D, #FF6B35);
+    border-radius: 2px;
+    margin: 20px auto 0;
+  }
+
+  /* Cards */
+  .card {
+    background: rgba(18, 18, 74, 0.7);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(8px);
+  }
+  .card h2 {
+    font-size: 17px;
+    font-weight: 800;
+    color: #4ECDC4;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .card h2 .icon { font-size: 20px; }
+  .card p {
+    font-size: 15px;
+    color: #b0bec5;
+    margin-bottom: 10px;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul {
+    list-style: none;
+    margin-top: 8px;
+  }
+  .card ul li {
+    font-size: 15px;
+    color: #b0bec5;
+    padding: 5px 0 5px 22px;
+    position: relative;
+  }
+  .card ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #6BCB77;
+    font-weight: 800;
+  }
+
+  /* Hero card */
+  .hero-card {
+    background: linear-gradient(135deg, rgba(78,205,196,0.15), rgba(255,107,157,0.1));
+    border-color: rgba(78,205,196,0.25);
+    text-align: center;
+  }
+  .hero-card p {
+    font-size: 16px;
+    color: #d0e8ff;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(107, 203, 119, 0.2);
+    border: 1px solid rgba(107, 203, 119, 0.4);
+    color: #6BCB77;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 5px 14px;
+    border-radius: 50px;
+    margin-top: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* Contact */
+  .contact-card {
+    background: linear-gradient(135deg, rgba(255,217,61,0.1), rgba(255,107,53,0.08));
+    border-color: rgba(255,217,61,0.2);
+    text-align: center;
+  }
+  .contact-card a {
+    color: #FFD93D;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .contact-card a:hover { text-decoration: underline; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #445;
+  }
+  .footer strong { color: #667; }
+
+  /* Last updated pill */
+  .updated {
+    display: inline-block;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 50px;
+    padding: 4px 14px;
+    font-size: 12px;
+    color: #556;
+    margin-bottom: 32px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <span class="app-icon">🚀</span>
+    <div class="app-name">AstroKids: Paint &amp; Learn</div>
+    <div class="tagline">Privacy Policy</div>
+    <div class="divider"></div>
+  </div>
+
+  <div style="text-align:center">
+    <span class="updated">Last updated: March 19, 2026</span>
+  </div>
+
+  <!-- Summary hero -->
+  <div class="card hero-card">
+    <p>AstroKids: Paint &amp; Learn is designed for children and we take privacy very seriously. This app <strong>does not collect, store, or share any personal information</strong> from its users — not from children, not from adults.</p>
+    <div class="badge">🛡️ No data collected — ever</div>
+  </div>
+
+  <!-- No data collected -->
+  <div class="card">
+    <h2><span class="icon">🔒</span> Information We Do NOT Collect</h2>
+    <p>We do not collect any personal information whatsoever. This includes:</p>
+    <ul>
+      <li>No names, email addresses, or contact details</li>
+      <li>No location data or GPS information</li>
+      <li>No device identifiers or advertising IDs</li>
+      <li>No usage analytics or behavioral tracking</li>
+      <li>No photos, camera, or microphone access</li>
+      <li>No contacts or calendar data</li>
+      <li>No payment or financial information</li>
+    </ul>
+  </div>
+
+  <!-- Local storage -->
+  <div class="card">
+    <h2><span class="icon">📱</span> Local Data Storage</h2>
+    <p>The app saves your game progress (completed planets and stars earned) <strong>locally on your device only</strong>, using the browser's localStorage. This data:</p>
+    <ul>
+      <li>Never leaves your device</li>
+      <li>Is never transmitted to any server</li>
+      <li>Is never shared with anyone</li>
+      <li>Can be deleted by clearing the app's data</li>
+    </ul>
+  </div>
+
+  <!-- No ads -->
+  <div class="card">
+    <h2><span class="icon">🚫</span> No Advertising</h2>
+    <p>AstroKids: Paint &amp; Learn contains <strong>zero advertisements</strong>. We do not use any third-party advertising networks, and we do not display ads of any kind to children or adults.</p>
+  </div>
+
+  <!-- No third parties -->
+  <div class="card">
+    <h2><span class="icon">🌐</span> No Third-Party Services</h2>
+    <p>This app does not integrate with or share any information with third-party services, including:</p>
+    <ul>
+      <li>No analytics platforms (Google Analytics, Firebase, etc.)</li>
+      <li>No social media SDKs</li>
+      <li>No crash reporting services</li>
+      <li>No cloud storage services</li>
+    </ul>
+  </div>
+
+  <!-- Children's privacy -->
+  <div class="card">
+    <h2><span class="icon">👶</span> Children's Privacy (COPPA &amp; GDPR-K)</h2>
+    <p>AstroKids: Paint &amp; Learn is specifically designed for children aged 4–11. We fully comply with the Children's Online Privacy Protection Act (COPPA) and applicable children's privacy laws worldwide.</p>
+    <p>Because we collect <strong>no data at all</strong>, there is no personal information of children to protect, store, or delete. Parents can let their children use this app with complete peace of mind.</p>
+  </div>
+
+  <!-- Internet access -->
+  <div class="card">
+    <h2><span class="icon">📡</span> Internet Access</h2>
+    <p>The app may request internet access solely to load the Google Fonts library for display purposes (font rendering). No personal data is transmitted in this process. The app is fully functional without an internet connection once installed.</p>
+  </div>
+
+  <!-- In-app purchases -->
+  <div class="card">
+    <h2><span class="icon">💳</span> In-App Purchases</h2>
+    <p>If the app offers in-app purchases, all payment processing is handled entirely by Apple through the App Store. We never see, receive, or store any payment or financial information. Apple's privacy policy governs all purchase transactions.</p>
+  </div>
+
+  <!-- Changes -->
+  <div class="card">
+    <h2><span class="icon">📋</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date. We encourage you to review this policy periodically. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+  </div>
+
+  <!-- Contact -->
+  <div class="card contact-card">
+    <h2 style="justify-content:center"><span class="icon">✉️</span> Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or our app, please contact us at:</p>
+    <p style="margin-top:12px">
+      <a href="mailto:echennoufiahmed@gmail.com">echennoufiahmed@gmail.com</a>
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p><strong>AstroKids: Paint &amp; Learn</strong> &nbsp;·&nbsp; © 2026 &nbsp;·&nbsp; All rights reserved</p>
+    <p style="margin-top:6px">Made with 🚀 for curious kids everywhere</p>
+  </div>
+
+</div>
+</body>
+</html>
